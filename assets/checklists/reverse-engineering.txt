@@ -1,0 +1,35 @@
+PROMAX55 — PCB REVERSE ENGINEERING CHECKLIST
+Start your enquiry: https://www.fiverr.com/promax55
+
+FIRST REVIEW
+- Board purpose, condition, and required result.
+- Physical board or photo-based work?
+- Available photos, source files, manuals, known faults, and firmware source.
+- Supply specifications, connector pinouts, attached loads and sensors.
+- Required deliverables, preferred CAD tool, target timeline.
+- Must the board remain functional? Is component removal acceptable?
+
+OPTION A — PHYSICAL BOARD
+1. Send an overview through Fiverr before shipping.
+2. Agree on shipping/return arrangements and inspection scope.
+3. Use antistatic protection and protective packaging; label connectors.
+4. Include relevant wiring information and agreed accessories.
+The shipping address and logistics are confirmed on Fiverr.
+
+OPTION B — PHOTOS AND MEASUREMENTS
+1. Both sides photographed directly from above, camera parallel to board.
+2. Sharp original-resolution files; even lighting; no filters/compression.
+3. Accurate length, width, thickness, mounting-hole sizes/positions and connectors.
+4. Add a ruler in the same plane as the board.
+5. Populated-board photos of both sides first; overlapping close-ups.
+6. Readable component markings, values, polarity and pin-one identifiers.
+7. Consistent orientation, filenames and component-position references.
+8. Agreed continuity checks and component measurements as requested.
+9. If agreed: record placements/orientations, then remove components and
+   photograph both sides of the bare board.
+
+Do not remove components before the review. Internal layers or connections
+hidden beneath packages may need further measurements or physical inspection.
+Resistance/continuity measurements require power disconnected. Powered checks
+and component removal require an agreed procedure and suitable skills/tools.
+Firmware extraction is assessed separately; protected code is not guaranteed.

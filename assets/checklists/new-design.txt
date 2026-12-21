@@ -1,0 +1,26 @@
+PROMAX55 — PCB DESIGN & MCU FIRMWARE CHECKLIST
+Start your enquiry: https://www.fiverr.com/promax55
+
+PROJECT INPUTS
+- Product purpose and detailed functions.
+- Supply voltages, expected current, loads, sensors, inputs and outputs.
+- Communication protocols, connectors and pinouts.
+- Board size, mounting points, enclosure drawings and operating environment.
+- MCU preferences, component preferences and available reference designs/code.
+- Firmware modes, timing, user controls, communications and error handling.
+- Prototype quantity, manufacturing preferences, budget and target timeline.
+- Required CAD/source, production, firmware and documentation deliverables.
+- Measurable acceptance criteria.
+
+STAGED WORKFLOW
+1. Agree on requirements, scope, milestones and acceptance criteria on Fiverr.
+2. Develop schematics, component selection and PCB layout; review dimensions.
+3. Manufacture/assemble a prototype. For complex firmware, a board is delivered
+   to my lab for development and testing. Agree costs, quantities and lead times.
+4. Bring up the board; program the MCU; debug and test actual hardware.
+5. Iterate as agreed, verify acceptance criteria and deliver the scoped files
+   with test notes and any remaining limitations.
+
+LAB EQUIPMENT
+Multimeter, bench power supply, oscilloscope, signal generator, and electronic
+components for prototyping and troubleshooting.
